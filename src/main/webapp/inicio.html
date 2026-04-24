@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>FishTeck - Login</title>
+    <link rel="icon" href="imagens/pesca1.png">
+
+    <style>
+        body {
+            background: #e3f2fd;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 40px;
+        }
+        .logo {
+            width: 150px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            margin: 10px 0;
+            color: #033f63;
+        }
+        .caixa {
+            width: 250px;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 8px;
+            border: 1px solid #999;
+        }
+        .botao {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 30px;
+            background: #0277bd;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        .botao:hover {
+            background: #015a8e;
+        }
+        .botao-login {
+            cursor: pointer;
+            border: none;
+            font-size: 16px;
+        }
+    </style>
+    
+</head>
+<body>
+
+
+    <h1>Bem-vindo ao FishTeck</h1>
+    <img src="imagens/pesca2.png" alt="Logo da FishTeck" class="logo">
+
+    <h1>Digite seu usuário e senha</h1>
+
+    
+    <form action="menu" method="post">
+        <input type="text" name="nome" placeholder="Usuário" class="caixa" required><br>
+        <input type="password" name="senha" placeholder="Senha" class="caixa" required><br>
+
+        
+        <button type="submit" class="botao botao-login">Acessar</button>
+    </form>
+
+    
+    <a href="adicionar" class="botao">Cadastrar-se</a>
+    
+    
+
+</body>
+</html>
